@@ -1,0 +1,1 @@
+We can see that it has 2 open ports. An ssh and an http. The ssh probably won't has anything for us, so I should search at the webpage. 

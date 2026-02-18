@@ -1,0 +1,1 @@
+The 4 discovered ports contains 445 and 139, which are MSS ports, it leads us that this is a windows machine. The web port conations a cloud selection, which allows us to uplad a file (shell, rce). Cooke:4bi13jqth3b95nqoocq7r1oinr. The drive only allows files from url, maybe a shell oppertunity. 

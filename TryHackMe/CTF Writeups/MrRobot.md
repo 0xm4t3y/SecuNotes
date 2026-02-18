@@ -1,0 +1,3 @@
+#ctf 
+
+the machine has 2 websites, it is gonna be a networking-room. i found two things, the first is a possibe xss, and the secound is a mail reset sendig function, if i could manipulate the web request...

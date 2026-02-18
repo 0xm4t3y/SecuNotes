@@ -1,0 +1,10 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "Tokyo Night",
+  "enabledCssSnippets": [
+    "dashboard",
+    "dashboard-read",
+    "pentest_pdf"
+  ],
+  "accentColor": "#a4a0ab"
+}

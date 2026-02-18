@@ -1,0 +1,1 @@
+sudo nmcli con mod <SSID> ipv4.dns <ip>

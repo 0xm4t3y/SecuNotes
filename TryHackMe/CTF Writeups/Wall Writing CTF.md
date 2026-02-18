@@ -1,0 +1,1 @@
+〰③ ╤ ℙ Å ⅀ ₷. It seems like a html 4.0 special character. Thats connected to them are: 246x, 

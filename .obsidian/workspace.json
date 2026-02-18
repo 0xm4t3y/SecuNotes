@@ -1,0 +1,358 @@
+{
+  "main": {
+    "id": "42c940c619395f1e",
+    "type": "split",
+    "children": [
+      {
+        "id": "3fa3e45d09899127",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "feee7137ef2220ec",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "HOME.md",
+                "mode": "preview",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "HOME"
+            }
+          },
+          {
+            "id": "449775c99b852e0a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TODO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
+            }
+          },
+          {
+            "id": "abca90962eefec4e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Report"
+            }
+          },
+          {
+            "id": "5f3e1dd8925ec363",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TODO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
+            }
+          },
+          {
+            "id": "18dfe49518a3737a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TryHackMe/Linux and Programming/PrivEsc.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PrivEsc"
+            }
+          },
+          {
+            "id": "b44a5e2e89c635bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portswigger Web Academy/File Upload Vulnerabilities.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "File Upload Vulnerabilities"
+            }
+          },
+          {
+            "id": "195f593423dc7952",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portswigger Web Academy/CORS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CORS"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1d285541e6580cfd",
+    "type": "split",
+    "children": [
+      {
+        "id": "f72daf3cf6bc3a9b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b2a09ca01715cc39",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "31e524e38814d9c0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "wires",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "44d2f5d88de07792",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "dc86cc34f616e53e",
+    "type": "split",
+    "children": [
+      {
+        "id": "68e92a64c605f245",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f863b5f69230603",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "XSS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for XSS"
+            }
+          },
+          {
+            "id": "eb9f90164289ee08",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "XSS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from XSS"
+            }
+          },
+          {
+            "id": "85034f277caae8a1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6cb3ebde0324497a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "XSS.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of XSS"
+            }
+          },
+          {
+            "id": "e87ce9d956609169",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "f6d72c07c794b533",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "20d4c0e974cc282e",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "f3594692558522a9",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "3f76e799292d774f",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          }
+        ],
+        "currentTab": 8
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "18dfe49518a3737a",
+  "lastOpenFiles": [
+    "TryHackMe/Networking and Web/OSI Model.md",
+    "TryHackMe/Networking and Web/How Websites Work.md",
+    "TryHackMe/Networking and Web/Wireshark.md",
+    "TryHackMe/Weaponization.md",
+    "Book Store Writeup.md",
+    "Portswigger Web Academy/Access Control.md",
+    "Attachments/Pasted image 20250613135940.png",
+    "Portswigger Web Academy/XSS.md",
+    "Portswigger Web Academy/Clickjacking.md",
+    "Portswigger Web Academy/Authentication Vulnerabilities.md",
+    "Portswigger Web Academy/CORS.md",
+    "Portswigger Web Academy/File Upload Vulnerabilities.md",
+    "Portswigger Web Academy/IDOR.md",
+    "Portswigger Web Academy/Information Disclosure.md",
+    "Portswigger Web Academy/OS Command Injection.md",
+    "Portswigger Web Academy/OAuth.md",
+    "Templates/Web-Checklist.md",
+    "Portswigger Web Academy/SSRF.md",
+    "Portswigger Web Academy/SQLi.md",
+    "Portswigger Web Academy/XXE Injection.md",
+    "TODO.md",
+    "Attachments/Pasted image 20250623001808.png",
+    "Attachments/Pasted image 20250623001233.png",
+    "Attachments/Pasted image 20250623000622.png",
+    "HOME.md",
+    "Capstone.md",
+    "Attachments/Pasted image 20250616141353.png",
+    "Attachments/Pasted image 20250616140929.png",
+    "Attachments/Pasted image 20250616140638.png",
+    "Attachments/Pasted image 20250616140125.png",
+    "Attachments/Pasted image 20250616135810.png",
+    "Attachments/Pasted image 20250616135514.png",
+    "Templates/Report.md",
+    "Portswigger Web Academy/CSRF.md",
+    "Portswigger Web Academy/Essential Skills.md",
+    "Own Methodologies/Fundamentals to Know.md",
+    "Programming/Web Coding",
+    "Programming",
+    "Own Methodologies",
+    "Daily Processes",
+    "Templates",
+    "TCM Capstone Chall",
+    "Programming/Python",
+    "TryHackMe/Windows and DNS",
+    "TryHackMe/Theories/Dova_Awareness.pdf",
+    "TryHackMe/Theories",
+    "TryHackMe/CTF Writeups.canvas",
+    "CTF Writeups.canvas",
+    "Untitled.canvas",
+    "Untitled/Untitled.canvas"
+  ]
+}

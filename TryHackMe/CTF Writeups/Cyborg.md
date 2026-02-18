@@ -1,0 +1,3 @@
+#ctf
+
+I have found 2 open ports, one of them is ssh while the other is an http port. At the website, we can find a /etc/ directory, which contains two file. One is the passwd file for the squid proxy, and the other is the config file, which writes that it uses the file to auth. The auth file does not work as an rsa id, so i does not know if it is a rabbit hole. Maybe i could crack the hash somehow but it was not successful before. found credentials in the mounted dir downloaded from the sitealex:S3cretP@s3. with the command `sudo -l` i checked some stuff and then run a file which i had sudo permission to.  not one of my favorite boxes, but was more great to learn

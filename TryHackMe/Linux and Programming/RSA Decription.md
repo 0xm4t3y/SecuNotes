@@ -1,0 +1,1 @@
+There is a powerful tool for it, called "RsaCtfTool", available from the blackarch repo, or from github. The usage on arch is `rsactftool -c <cipher> -n <modulus> -e <exponent>`. Btw, rtfm 'cause it's kinda confusing
