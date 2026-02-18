@@ -1,4 +1,4 @@
-# 🛡️ Cybersecurity Notes Vault
+# 🛡️ CyberSecurity Notes Vault
 
 This repository contains my personal **cybersecurity notes** collected over the years, along with my exported **.obsidian** vault files.
 
@@ -9,9 +9,8 @@ These notes document my learning journey across different domains of cybersecuri
 - Network Security
 - Web Application Security
 - Penetration Testing
-- Cryptography
-- Threat Analysis
-- Tools & Labs
+- Privilege Escalation
+- Tools & Usage
 - CTF Writeups
 - Security Concepts & Methodologies
 
