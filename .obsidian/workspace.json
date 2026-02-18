@@ -22,93 +22,8 @@
               "icon": "lucide-file",
               "title": "HOME"
             }
-          },
-          {
-            "id": "449775c99b852e0a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TODO.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "TODO"
-            }
-          },
-          {
-            "id": "abca90962eefec4e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Templates/Report.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Report"
-            }
-          },
-          {
-            "id": "5f3e1dd8925ec363",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TODO.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "TODO"
-            }
-          },
-          {
-            "id": "18dfe49518a3737a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TryHackMe/Linux and Programming/PrivEsc.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "PrivEsc"
-            }
-          },
-          {
-            "id": "b44a5e2e89c635bf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Portswigger Web Academy/File Upload Vulnerabilities.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "File Upload Vulnerabilities"
-            }
-          },
-          {
-            "id": "195f593423dc7952",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Portswigger Web Academy/CORS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CORS"
-            }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -302,53 +217,53 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "18dfe49518a3737a",
+  "active": "feee7137ef2220ec",
   "lastOpenFiles": [
+    "Templates/Report.md",
+    "Templates/Gathering.md",
+    "TODO.md",
+    "PEH.md.md",
+    "Own Methodologies/Penetration Testing.md",
+    "Own Methodologies/Fundamentals to Know.md",
+    "Own Methodologies",
+    "Capstone.md",
+    "Book Store Writeup.md",
+    "2025-04-30.md",
+    "Templates/Web-Checklist.md",
+    "Templates/Daily.md",
+    "Portswigger Web Academy/CORS.md",
+    "TryHackMe/Theories/Dova_Awareness.pdf",
+    "HOME.md",
+    "Portswigger Web Academy/File Upload Vulnerabilities.md",
+    "Programming/Python/1. Basics.md",
+    "TryHackMe/Linux and Programming/PrivEsc.md",
     "TryHackMe/Networking and Web/OSI Model.md",
     "TryHackMe/Networking and Web/How Websites Work.md",
     "TryHackMe/Networking and Web/Wireshark.md",
     "TryHackMe/Weaponization.md",
-    "Book Store Writeup.md",
     "Portswigger Web Academy/Access Control.md",
     "Attachments/Pasted image 20250613135940.png",
     "Portswigger Web Academy/XSS.md",
     "Portswigger Web Academy/Clickjacking.md",
     "Portswigger Web Academy/Authentication Vulnerabilities.md",
-    "Portswigger Web Academy/CORS.md",
-    "Portswigger Web Academy/File Upload Vulnerabilities.md",
     "Portswigger Web Academy/IDOR.md",
     "Portswigger Web Academy/Information Disclosure.md",
-    "Portswigger Web Academy/OS Command Injection.md",
-    "Portswigger Web Academy/OAuth.md",
-    "Templates/Web-Checklist.md",
-    "Portswigger Web Academy/SSRF.md",
-    "Portswigger Web Academy/SQLi.md",
-    "Portswigger Web Academy/XXE Injection.md",
-    "TODO.md",
     "Attachments/Pasted image 20250623001808.png",
     "Attachments/Pasted image 20250623001233.png",
     "Attachments/Pasted image 20250623000622.png",
-    "HOME.md",
-    "Capstone.md",
     "Attachments/Pasted image 20250616141353.png",
     "Attachments/Pasted image 20250616140929.png",
     "Attachments/Pasted image 20250616140638.png",
     "Attachments/Pasted image 20250616140125.png",
     "Attachments/Pasted image 20250616135810.png",
     "Attachments/Pasted image 20250616135514.png",
-    "Templates/Report.md",
-    "Portswigger Web Academy/CSRF.md",
-    "Portswigger Web Academy/Essential Skills.md",
-    "Own Methodologies/Fundamentals to Know.md",
     "Programming/Web Coding",
     "Programming",
-    "Own Methodologies",
     "Daily Processes",
     "Templates",
     "TCM Capstone Chall",
     "Programming/Python",
     "TryHackMe/Windows and DNS",
-    "TryHackMe/Theories/Dova_Awareness.pdf",
     "TryHackMe/Theories",
     "TryHackMe/CTF Writeups.canvas",
     "CTF Writeups.canvas",
