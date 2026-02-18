@@ -1,4 +1,4 @@
-# 🛡️ CyberSecurity Notes Vault
+# CyberSecurity Notes Vault
 
 This repository contains my personal **cybersecurity notes** collected over the years, along with my exported **.obsidian** vault files.
 
@@ -14,12 +14,12 @@ These notes document my learning journey across different domains of cybersecuri
 - CTF Writeups
 - Security Concepts & Methodologies
 
-## 📂 Structure
+## Structure
 
 The repository mirrors my Obsidian vault structure.  
 All markdown files are interconnected and can be best explored using **Obsidian**.
 
-## 🧠 Purpose
+## Purpose
 
 This vault serves as:
 - A personal knowledge base  
