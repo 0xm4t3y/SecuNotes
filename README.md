@@ -1,9 +1,9 @@
 # Offensive Security Notes
 
-This repository contains my personal **cybersecurity notes** collected over the years, along with my exported **.obsidian** vault files.
+This repository contains my personal **cybersecurity notes** collected over the years, along with my exported **.obsidian** vault files:
+<img width="1919" height="1080" alt="note_screen" src="https://github.com/user-attachments/assets/509e4b7f-e64f-413c-9ec3-1c50552e68d6" />
 
 
-<img width="3840" height="1080" alt="Screenshot" src="https://github.com/user-attachments/assets/57c0db84-3f33-40e2-9de8-86eca19cb9ea" />
 
 These notes document my learning journey across different domains of cybersecurity, including:
 
