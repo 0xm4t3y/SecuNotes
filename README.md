@@ -1,4 +1,4 @@
-# CyberSecurity Notes Vault
+# Offensive Security Notes Vault
 
 This repository contains my personal **cybersecurity notes** collected over the years, along with my exported **.obsidian** vault files.
 
