@@ -2,7 +2,8 @@
 
 This repository contains my personal **cybersecurity notes** collected over the years, along with my exported **.obsidian** vault files.
 
-![image](https://github.com/user-attachments/assets/82df1e91-4835-403d-aba1-12a04d0d7bfd)
+
+<img width="3840" height="1080" alt="Screenshot" src="https://github.com/user-attachments/assets/57c0db84-3f33-40e2-9de8-86eca19cb9ea" />
 
 These notes document my learning journey across different domains of cybersecurity, including:
 
