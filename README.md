@@ -30,7 +30,9 @@ This vault serves as:
 ## ⚠️ Disclaimer
 
 These notes are for **educational purposes only**.  
-They reflect my personal understanding at the time of writing and may evolve over time.
+They reflect my personal understanding at the time of writing and will evolve over time.
+
+Please note that this repository doesn't aim to document obvious or trivial aspects of the work. The focus is on providing concise, accurate, and simple information that gets straight to the point.
 
 ---
 
